@@ -1,0 +1,11 @@
+{
+  "name": "bias-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node audit.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  }
+}
